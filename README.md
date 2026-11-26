@@ -31,7 +31,7 @@ Building systems that go beyond traditional programming and actually learn from 
 - **HTML & CSS**
 - **Bash / Shell**
 - **Rust**
-- **Go**
+- **java**
 
 ## My Philosophy
 
